@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://zamisolsol.github.io/miku-day/"><img src="./readme-media/cover.webp" width="100%" alt="Miku Day · 미쿠와 함께하는 하루"></a>
+  <a href="https://zamisolsol.github.io/miku-day/"><img src="./cover.webp" width="100%" alt="Miku Day · 미쿠와 함께하는 하루"></a>
 </p>
 
 <p align="center">
@@ -9,19 +9,19 @@
 </p>
 
 <p align="center">
-  <a href="https://zamisolsol.github.io/miku-day/"><img src="./readme-media/home.png" width="27%" alt="미쿠 데이 열기"></a> &nbsp; <a href="https://zamisolsol.github.io/miku-day/#planner"><img src="./readme-media/plan.png" width="27%" alt="계획 세우기"></a> &nbsp; <a href="https://zamisolsol.github.io/miku-day/#journal"><img src="./readme-media/write.png" width="27%" alt="일기 쓰기"></a>
+  <a href="https://zamisolsol.github.io/miku-day/"><img src="./home.png" width="27%" alt="미쿠 데이 열기"></a> &nbsp; <a href="https://zamisolsol.github.io/miku-day/#planner"><img src="./plan.png" width="27%" alt="계획 세우기"></a> &nbsp; <a href="https://zamisolsol.github.io/miku-day/#journal"><img src="./write.png" width="27%" alt="일기 쓰기"></a>
 </p>
 
 ## 💌 오늘은 어떤 미쿠였나요?
 
 <p align="center">
-  <img src="./readme-media/moods.png" width="340" alt="기분을 나타내는 미쿠 표정 다섯 가지">
+  <img src="./moods.png" width="340" alt="기분을 나타내는 미쿠 표정 다섯 가지">
 </p>
 
 **최고 · 행복 · 보통 · 슬픔 · 화남** 중 오늘 기분과 가장 닮은 표정을 골라 보세요. 한 줄만 적고 싶은 날엔 홈에서 바로 쓰고, 조금 더 꾸미고 싶은 날엔 **일기 꾸미기**를 눌러요.
 
 <p align="center">
-  <a href="https://zamisolsol.github.io/miku-day/#journal"><img src="./readme-media/journal.jpg" width="89%" alt="소다 브이 배경에 개구체로 쓴 일기와 강아지, 하트, 별 스티커를 꾸민 모습"></a>
+  <a href="https://zamisolsol.github.io/miku-day/#journal"><img src="./journal.jpg" width="89%" alt="소다 브이 배경에 개구체로 쓴 일기와 강아지, 하트, 별 스티커를 꾸민 모습"></a>
 </p>
 
 - **사진 위에 쓰기**　기본 배경 10종 중 하나를 고르거나 직접 찍은 사진을 배경으로 써 보세요. 사진이 진해서 글씨가 잘 안 보이면 **사진 농도**를 낮춰요.
@@ -34,7 +34,7 @@
 달력에서 날짜를 고르고 **계획 추가**를 눌러 보세요. 시간을 정하고 공부·취미·건강·일상·약속·기타 중 알맞은 분류를 골라요. 할 일을 하나씩 체크하면 진행 막대가 채워져요.
 
 <p align="center">
-  <a href="https://zamisolsol.github.io/miku-day/#planner"><img src="./readme-media/planner.jpg" width="100%" alt="월간 달력과 오늘의 계획 5개 중 3개를 완료한 플래너"></a>
+  <a href="https://zamisolsol.github.io/miku-day/#planner"><img src="./planner.jpg" width="100%" alt="월간 달력과 오늘의 계획 5개 중 3개를 완료한 플래너"></a>
 </p>
 
 **달력**의 민트색 점은 계획, 분홍색 점은 일기가 있는 날을 뜻해요. 아래쪽 **주간 계획**에서는 일주일치 일정을 한눈에 볼 수 있어요.
